@@ -637,6 +637,7 @@ PRODUCT_PACKAGES += \
     libnspextensiongenericqnnservice \
     libnspextensionsuperresolutionservice \
     libnspframework \
+    liboemcrypto \
     liboischannel \
     libopencv_core \
     libopencv_imgproc \
