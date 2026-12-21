@@ -29,7 +29,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/permissions/vendor.qti.ims.rcsservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/vendor.qti.ims.rcsservice.xml \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/permissions/vendor.qti.imsdatachannel.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/vendor.qti.imsdatachannel.xml \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml \
-    vendor/motorola/sm8845-common/proprietary/system_ext/etc/public.libraries-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/qspa/qspa_default.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/qspa/qspa_default.rc \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/seccomp_policy/wfdservice64.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice64.policy \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_telephony_system_packages_config.xml \
@@ -87,6 +86,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/dataadpl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataadpl.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/dataqti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataqti.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/hw/init.qti.kernel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qti.kernel.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/hw/init.qti.kernel.target.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qti.kernel.target.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.qti.ese.strongbox.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.ese.strongbox.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/ims-dataservice-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims-dataservice-daemon.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/ims_rtp_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims_rtp_daemon.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/imsdaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/imsdaemon.rc \
@@ -128,10 +129,14 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.zuialarm.hardware.alarm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.zuialarm.hardware.alarm-service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_canoe_sku3/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_sku3/video_system_specs.json \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_canoe_v1/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_v1/video_system_specs.json \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_canoe_sku3.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_canoe_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_canoe_v1.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_performance_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_canoe_sku3.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_performance_canoe_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_canoe_v1.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_canoe_sku3.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_canoe_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_canoe_v1.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/models/acd/event.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/event.eai \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/models/acd/music.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/music.eai \
@@ -226,7 +231,6 @@ PRODUCT_PACKAGES += \
     libVkLayer_ADRENO_qprofiler \
     libq3dtools_adreno \
     libq3dtools_esx \
-    ese_weaver_thales \
     android.hardware.bluetooth.audio-impl-qti \
     android.hardware.bluetooth.lmp_event-impl-qti \
     android.hardware.bluetooth.ranging@aidl-impl-qti \
@@ -386,7 +390,6 @@ PRODUCT_PACKAGES += \
     libintervmipc \
     libizat_client_api \
     libizat_core \
-    libjc_weaver_transport \
     libjnihelper \
     libkcl \
     libkernelmanager \
@@ -1016,10 +1019,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.keymaster@4.0-service-qti \
     android.hardware.secure_element-service.qti \
-    android.hardware.security.keymint-service.strongbox-thales \
     android.hardware.security.onekeymint-service-qti \
-    android.hardware.sensors-service.multihal \
-    android.hardware.weaver-service.thales \
     motorola.hardware.sensorext-service \
     qconfigservice \
     qcrilNrd \
@@ -1034,12 +1034,22 @@ PRODUCT_PACKAGES += \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
+    init.kernel.init_boot-memory \
+    init.kernel.post_boot-alor \
+    init.kernel.post_boot-alor_5_1 \
+    init.kernel.post_boot-alor_5_2 \
+    init.kernel.post_boot-alor_6_1 \
+    init.kernel.post_boot-alor_default_6_2 \
     init.kernel.post_boot-canoe \
     init.kernel.post_boot-canoe_5_1 \
     init.kernel.post_boot-canoe_5_2 \
     init.kernel.post_boot-canoe_6_1 \
     init.kernel.post_boot-canoe_default_6_2 \
+    init.kernel.post_boot-memory \
     init.kernel.post_boot \
+    init.qcrild \
+    init.qti.ese.strongbox \
+    start_subsys \
     init.qcom.sensors \
     init.qti.kernel \
     init.qti.keymaster \

@@ -1,4 +1,0 @@
-libupdateprof.qti.so
-libdiag_system.qti.so
-libqesdk_ndk_platform.qti.so
-liblistenjni.qti.so
