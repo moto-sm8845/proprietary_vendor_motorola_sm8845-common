@@ -51,23 +51,11 @@ cc_prebuilt_library_shared {
             srcs: [
                 "proprietary/vendor/lib64/android.hardware.bluetooth.audio-impl.so",
             ],
-            shared_libs: [
-                "android.hardware.bluetooth.audio-V5-ndk",
-                "libbase",
-                "libbinder_ndk",
-                "libcutils",
-                "libfmq",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
         },
     },
     compile_multilib: "64",
     // The stock V5 blob links the source-built V6 libbluetooth_audio_session_aidl.so;
-    // listing it here would pull V6 into this module's AIDL graph alongside V5.
+    // listing its deps here would pull V5 and V6 into the same AIDL graph.
     check_elf_files: false,
     prefer: true,
     soc_specific: true,
@@ -3395,21 +3383,12 @@ cc_prebuilt_library_shared {
             srcs: [
                 "proprietary/vendor/lib64/libaudioplatformconverter.qti.so",
             ],
-            shared_libs: [
-                "android.hardware.audio.core-V3-ndk",
-                "android.hardware.common-V2-ndk",
-                "android.media.audio.common.types-V4-ndk",
-                "libbase",
-                "libstagefright_foundation",
-                "libar-pal",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
         },
     },
     compile_multilib: "64",
+    // The stock V3/V4 blob replaces the source-built V4/V5 module; listing its
+    // deps here would pull both AIDL generations into the same graph.
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
