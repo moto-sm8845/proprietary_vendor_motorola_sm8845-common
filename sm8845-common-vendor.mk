@@ -966,7 +966,6 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.voice.xml \
     android.hardware.secure_element.xml \
     android.hardware.security.onekeymint-service-qti.xml \
-    bluetooth_audio.xml \
     bluetooth_hci.xml \
     bluetooth_sar.xml \
     bttpi-saidl.xml \
