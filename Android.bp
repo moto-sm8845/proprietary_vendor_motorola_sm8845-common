@@ -58,7 +58,6 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libfmq",
                 "liblog",
-                "libbluetooth_audio_session_aidl",
                 "libc++",
                 "libc",
                 "libm",
@@ -67,6 +66,9 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
+    // The stock V5 blob links the source-built V6 libbluetooth_audio_session_aidl.so;
+    // listing it here would pull V6 into this module's AIDL graph alongside V5.
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -3370,6 +3372,36 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libexpat",
                 "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioplatformconverter.qti",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudioplatformconverter.qti.so",
+            ],
+            shared_libs: [
+                "android.hardware.audio.core-V3-ndk",
+                "android.hardware.common-V2-ndk",
+                "android.media.audio.common.types-V4-ndk",
+                "libbase",
+                "libstagefright_foundation",
+                "libar-pal",
                 "libc++",
                 "libc",
                 "libm",
