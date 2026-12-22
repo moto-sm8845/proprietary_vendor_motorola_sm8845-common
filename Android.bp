@@ -901,6 +901,72 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libaudiocorehal.default",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/libaudiocorehal.default.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+    required: [
+        "manifest_audiocorehal_default.xml",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudiocorehal.qti",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/libaudiocorehal.qti.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioeffecthal.qti",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/libaudioeffecthal.qti.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+    required: [
+        "audioeffectservice_qti.xml",
+    ],
+}
+
+cc_prebuilt_library_shared {
     name: "libqtigatekeeper",
     owner: "motorola",
     strip: {
@@ -3343,6 +3409,25 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioserviceexampleimpl",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudioserviceexampleimpl.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
@@ -21154,7 +21239,6 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
-
 prebuilt_etc_xml {
     name: "android.hardware.security.onekeymint-service-qti.xml",
     owner: "motorola",
@@ -21163,8 +21247,6 @@ prebuilt_etc_xml {
     sub_dir: "vintf/manifest",
     soc_specific: true,
 }
-
-
 
 prebuilt_etc_xml {
     name: "bluetooth_hci.xml",
@@ -21951,7 +22033,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-
 cc_prebuilt_binary {
     name: "motorola.hardware.sensorext-service",
     owner: "motorola",
@@ -22459,46 +22540,6 @@ cc_prebuilt_binary {
 }
 
 sh_binary {
-    name: "init.kernel.post_boot-canoe",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe.sh",
-    filename: "init.kernel.post_boot-canoe.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-canoe_5_1",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_5_1.sh",
-    filename: "init.kernel.post_boot-canoe_5_1.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-canoe_5_2",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_5_2.sh",
-    filename: "init.kernel.post_boot-canoe_5_2.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-canoe_6_1",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_6_1.sh",
-    filename: "init.kernel.post_boot-canoe_6_1.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-canoe_default_6_2",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_default_6_2.sh",
-    filename: "init.kernel.post_boot-canoe_default_6_2.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.kernel.init_boot-memory",
     owner: "motorola",
     src: "proprietary/vendor/bin/init.kernel.init_boot-memory.sh",
@@ -22547,6 +22588,46 @@ sh_binary {
 }
 
 sh_binary {
+    name: "init.kernel.post_boot-canoe",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe.sh",
+    filename: "init.kernel.post_boot-canoe.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_5_1",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_5_1.sh",
+    filename: "init.kernel.post_boot-canoe_5_1.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_5_2",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_5_2.sh",
+    filename: "init.kernel.post_boot-canoe_5_2.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_6_1",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_6_1.sh",
+    filename: "init.kernel.post_boot-canoe_6_1.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-canoe_default_6_2",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_default_6_2.sh",
+    filename: "init.kernel.post_boot-canoe_default_6_2.sh",
+    soc_specific: true,
+}
+
+sh_binary {
     name: "init.kernel.post_boot-memory",
     owner: "motorola",
     src: "proprietary/vendor/bin/init.kernel.post_boot-memory.sh",
@@ -22563,6 +22644,14 @@ sh_binary {
 }
 
 sh_binary {
+    name: "init.qcom.sensors",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.qcom.sensors.sh",
+    filename: "init.qcom.sensors.sh",
+    soc_specific: true,
+}
+
+sh_binary {
     name: "init.qcrild",
     owner: "motorola",
     src: "proprietary/vendor/bin/init.qcrild.sh",
@@ -22575,23 +22664,6 @@ sh_binary {
     owner: "motorola",
     src: "proprietary/vendor/bin/init.qti.ese.strongbox.sh",
     filename: "init.qti.ese.strongbox.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "start_subsys",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/start_subsys.sh",
-    filename: "start_subsys.sh",
-    soc_specific: true,
-}
-
-
-sh_binary {
-    name: "init.qcom.sensors",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.qcom.sensors.sh",
-    filename: "init.qcom.sensors.sh",
     soc_specific: true,
 }
 
@@ -23562,6 +23634,14 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "start_subsys",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/start_subsys.sh",
+    filename: "start_subsys.sh",
     soc_specific: true,
 }
 

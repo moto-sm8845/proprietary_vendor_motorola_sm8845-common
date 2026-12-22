@@ -87,11 +87,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/dataqti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dataqti.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/hw/init.qti.kernel.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qti.kernel.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/hw/init.qti.kernel.target.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.qti.kernel.target.rc \
-    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.qti.ese.strongbox.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.ese.strongbox.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/ims-dataservice-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims-dataservice-daemon.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/ims_rtp_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims_rtp_daemon.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/imsdaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/imsdaemon.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.qccvendor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qccvendor.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.qti.ese.strongbox.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.ese.strongbox.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.qti.media.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.media.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.qti.qcv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.qcv.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.spdaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.spdaemon.rc \
@@ -240,6 +240,9 @@ PRODUCT_PACKAGES += \
     audio.primary.default \
     audio_radar.primary.default \
     libEseUtils \
+    libaudiocorehal.default \
+    libaudiocorehal.qti \
+    libaudioeffecthal.qti \
     libqtigatekeeper \
     mbedtls_qti \
     motorola.hardware.audio.radar2-impl \
@@ -323,6 +326,7 @@ PRODUCT_PACKAGES += \
     libaualgo_azp_wrapper \
     libaualgo_foundation \
     libaudio_log_utils \
+    libaudioserviceexampleimpl \
     libbacklight-calib \
     libbatching \
     libbluetooth_audio_session_aidl_qti \
@@ -1047,10 +1051,9 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-canoe_default_6_2 \
     init.kernel.post_boot-memory \
     init.kernel.post_boot \
+    init.qcom.sensors \
     init.qcrild \
     init.qti.ese.strongbox \
-    start_subsys \
-    init.qcom.sensors \
     init.qti.kernel \
     init.qti.keymaster \
     init.qti.media \
@@ -1087,6 +1090,7 @@ PRODUCT_PACKAGES += \
     spdaemon \
     sscrpcd \
     ssr_setup \
+    start_subsys \
     system_dlkm_modprobe \
     tftp_server \
     thermal-engine-v2 \
