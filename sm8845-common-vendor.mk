@@ -972,6 +972,7 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.messaging.xml \
     android.hardware.radio.modem.xml \
     android.hardware.radio.network.xml \
+    android.hardware.radio.sap.xml \
     android.hardware.radio.sim.xml \
     android.hardware.radio.voice.xml \
     android.hardware.secure_element.xml \
