@@ -98,7 +98,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.time_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.time_daemon.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.vendor.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sensors.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.vendor.wlan.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.wlan.rc \
-    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.zuipoweroffalarm.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.zuipoweroffalarm.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init_thermal-engine-v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine-v2.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/loc-launcher.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loc-launcher.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/motorola.hardware.sensorext.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.sensorext.service.rc \
@@ -126,7 +125,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.tftp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.tftp.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
-    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.zuialarm.hardware.alarm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.zuialarm.hardware.alarm-service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_canoe_sku3/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_sku3/video_system_specs.json \
@@ -204,6 +202,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mbn \
     vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mdt \
     vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/cps4059.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cps4059.bin \
     vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu20_1v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v.mbn \
     vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu20_1v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v_unsigned.mbn \
     vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu30_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu30_4v.mbn \
@@ -238,14 +237,12 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth@aidl-impl-qti \
     android.hardware.gnss-aidl-impl-qti \
     audio.primary.default \
-    audio_radar.primary.default \
     libEseUtils \
     libaudiocorehal.default \
     libaudiocorehal.qti \
     libaudioeffecthal.qti \
     libqtigatekeeper \
     mbedtls_qti \
-    motorola.hardware.audio.radar2-impl \
     qc_bcs_lib \
     sensors.dynamic_sensor_hal \
     vendor.qti.hardware.alarm-impl \
@@ -621,7 +618,6 @@ PRODUCT_PACKAGES += \
     libwqe \
     libxml \
     libxtadapter \
-    motorola.hardware.audio.radar2-V1-ndk \
     motorola.hardware.sensors-V1-ndk \
     qcrilInterfaces \
     qcrilIntermodulemsgs \
@@ -807,7 +803,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccvndhal_aidl-halimpl \
     vendor.qti.qspmhal-V1-ndk \
     vendor.qti.syshealthmon-V1-ndk \
-    vendor.zuialarm.hardware.alarm-V1-ndk \
     vendor_lib_rfsa_adsp_capi_pvc_so \
     vendor_lib_rfsa_adsp_capi_us_mt_det_so \
     vendor_lib_rfsa_adsp_capi_us_mt_gen_so \
@@ -986,7 +981,6 @@ PRODUCT_PACKAGES += \
     dataconnection-saidl.xml \
     deviceinfo-saidl.xml \
     imsdcservice-saidl.xml \
-    motorola.hardware.audio.radar2.xml \
     motorola.hardware.sensorext.service.xml \
     qcrilhook-saidl.xml \
     qms-saidl.xml \
@@ -1009,7 +1003,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.trustedui-aidl-service.xml \
     vendor.qti.hardware.vpp-service.xml \
     vendor.qti.hardware.wifidisplaysession-service.xml \
-    vendor.zuialarm.hardware.alarm.xml \
     vendor.qti.qccsyshal_aidl-service.xml \
     adpl \
     adsprpcd \
@@ -1036,7 +1029,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
-    vendor.zuialarm.hardware.alarm-service \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
@@ -1105,7 +1097,6 @@ PRODUCT_PACKAGES += \
     wfdvndservice \
     wifidisplayhalservice \
     xtra-daemon \
-    zui_power_off_alarm \
     dpmd \
     qccsyshal@1.2-service \
     qccsyshal_aidl-service \
