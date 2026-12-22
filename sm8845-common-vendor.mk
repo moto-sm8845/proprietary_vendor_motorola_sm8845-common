@@ -979,6 +979,7 @@ PRODUCT_PACKAGES += \
     bluetooth_hci.xml \
     bluetooth_sar.xml \
     bttpi-saidl.xml \
+    c2_manifest_vendor.xml \
     c2_manifest_vendor_audio.xml \
     cacert-saidl.xml \
     dataconnection-saidl.xml \
