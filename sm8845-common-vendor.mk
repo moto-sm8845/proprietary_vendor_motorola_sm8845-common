@@ -972,6 +972,7 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.messaging.xml \
     android.hardware.radio.modem.xml \
     android.hardware.radio.network.xml \
+    android.hardware.radio.sap.xml \
     android.hardware.radio.sim.xml \
     android.hardware.radio.voice.xml \
     android.hardware.secure_element.xml \
@@ -979,6 +980,7 @@ PRODUCT_PACKAGES += \
     bluetooth_hci.xml \
     bluetooth_sar.xml \
     bttpi-saidl.xml \
+    c2_manifest_vendor.xml \
     c2_manifest_vendor_audio.xml \
     cacert-saidl.xml \
     dataconnection-saidl.xml \
