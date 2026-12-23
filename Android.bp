@@ -41,8 +41,9 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.bluetooth.audio-impl",
+    name: "android.hardware.bluetooth.audio-impl-moto",
     owner: "motorola",
+    stem: "android.hardware.bluetooth.audio-impl",
     strip: {
         none: true,
     },
@@ -57,7 +58,6 @@ cc_prebuilt_library_shared {
     // The stock V5 blob links the source-built V6 libbluetooth_audio_session_aidl.so;
     // listing its deps here would pull V5 and V6 into the same AIDL graph.
     check_elf_files: false,
-    prefer: true,
     soc_specific: true,
 }
 

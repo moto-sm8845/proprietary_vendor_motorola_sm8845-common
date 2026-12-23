@@ -212,7 +212,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     aidl_hdcp_interface-V1-ndk \
-    prebuilt_android.hardware.bluetooth.audio-impl \
+    android.hardware.bluetooth.audio-impl-moto \
     btaudio_offload_if \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@1.0 \
