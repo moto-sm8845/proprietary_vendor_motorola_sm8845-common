@@ -212,6 +212,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     aidl_hdcp_interface-V1-ndk \
+    android.hardware.bluetooth.audio-impl-moto \
     btaudio_offload_if \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@1.0 \
@@ -323,6 +324,7 @@ PRODUCT_PACKAGES += \
     libaualgo_azp_wrapper \
     libaualgo_foundation \
     libaudio_log_utils \
+    libaudioplatformconverter.qti \
     libaudioserviceexampleimpl \
     libbacklight-calib \
     libbatching \
@@ -692,6 +694,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.data.mwqem@1.0 \
     vendor.qti.data.mwqemaidlservice-V1-ndk \
     vendor.qti.data.slm@1.0 \
+    vendor.qti.diaghal-V1-ndk_vendor \
     vendor.qti.diaghal@1.0_vendor \
     vendor.qti.esepowermanager@1.0 \
     vendor.qti.gnss-V8-ndk \
@@ -722,6 +725,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.lceaidlservice-V1-ndk \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
+    vendor.qti.hardware.dpmaidlservice-V1-ndk_vendor \
     vendor.qti.hardware.dsp-V1-ndk \
     vendor.qti.hardware.dsp@1.0 \
     vendor.qti.hardware.fm-V1-ndk \
@@ -785,13 +789,17 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
     vendor.qti.ims.callcapability@1.0 \
+    vendor.qti.ims.callcapabilityaidlservice-V1-ndk_vendor \
     vendor.qti.ims.callinfo@1.0 \
     vendor.qti.ims.configaidlservice-V1-ndk \
+    vendor.qti.ims.connectionaidlservice-V1-ndk_vendor \
     vendor.qti.ims.factoryaidlservice-V1-ndk \
     vendor.qti.ims.rcsconfig@1.0 \
     vendor.qti.ims.rcsconfig@1.1 \
     vendor.qti.ims.rcsconfig@2.0 \
     vendor.qti.ims.rcsconfig@2.1 \
+    vendor.qti.ims.rcssipaidlservice-V1-ndk_vendor \
+    vendor.qti.ims.rcsuceaidlservice-V1-ndk_vendor \
     vendor.qti.latency@2.0 \
     vendor.qti.latency@2.1 \
     vendor.qti.latency@2.2 \
@@ -861,14 +869,6 @@ PRODUCT_PACKAGES += \
     motorola.hardware.camera.desktop@2.0 \
     vendor.qti.ImsRtpService-V1-ndk \
     vendor.qti.ImsRtpService-V2-ndk \
-    vendor.qti.data.factory@2.0 \
-    vendor.qti.data.factory@2.1 \
-    vendor.qti.data.factory@2.2 \
-    vendor.qti.data.factory@2.3 \
-    vendor.qti.data.factory@2.4 \
-    vendor.qti.data.factory@2.5 \
-    vendor.qti.data.factory@2.6 \
-    vendor.qti.data.factory@2.7 \
     vendor.qti.diaghal-V1-ndk \
     vendor.qti.diaghal@1.0 \
     vendor.qti.hardware.alarm@1.0 \
@@ -890,7 +890,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qccsyshal@1.2-halimpl \
     vendor.qti.hardware.qccsyshal@1.2 \
     vendor.qti.hardware.qccvndhal@1.0 \
-    vendor.qti.hardware.radio.lpa@1.3 \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.wifidisplaysession@1.0 \
     vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk \
@@ -900,11 +899,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.connection@1.0 \
     vendor.qti.ims.connectionaidlservice-V1-ndk \
     vendor.qti.ims.datachannelservice-V3-ndk \
-    vendor.qti.ims.factory@1.0 \
-    vendor.qti.ims.factory@1.1 \
-    vendor.qti.ims.factory@2.0 \
-    vendor.qti.ims.factory@2.1 \
-    vendor.qti.ims.factory@2.2 \
     vendor.qti.ims.rcssip@1.0 \
     vendor.qti.ims.rcssip@1.1 \
     vendor.qti.ims.rcssip@1.2 \
@@ -972,6 +966,7 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.voice.xml \
     android.hardware.secure_element.xml \
     android.hardware.security.onekeymint-service-qti.xml \
+    bluetooth_audio.xml \
     bluetooth_hci.xml \
     bluetooth_sar.xml \
     bttpi-saidl.xml \

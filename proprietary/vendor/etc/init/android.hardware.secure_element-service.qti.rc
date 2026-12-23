@@ -17,5 +17,3 @@ on post-fs && property:ro.bootmode=mot-factory
     chown root system /proc/config/bl_notify.ese/ascii
 
 # moto
-on property:ro.product.is_production=false && property:persist.vendor.ese.mute=*
-    start vendor.tzlogd-dump
