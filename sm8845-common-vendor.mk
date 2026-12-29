@@ -6,6 +6,81 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/motorola/sm8845-common
 
 PRODUCT_COPY_FILES += \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n00.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n00.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n01.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n01.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n02.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n02.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n05.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n05.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n06.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n06.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n08.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n08.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n12.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n12.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n16.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n16.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n17.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n17.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n18.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n18.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n19.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n19.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n20.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n20.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n21.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n21.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n22.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n22.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n23.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n23.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n24.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n24.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n25.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n25.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n28.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n28.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n35.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n35.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n36.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n36.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n38.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n38.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n39.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n39.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n43.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n43.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n44.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n44.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n45.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n45.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n50.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n50.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n51.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n51.sm8845.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n54.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n54.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n56.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n56.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n57.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n57.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n58.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n58.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n59.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n59.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n62.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n62.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n63.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n63.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n64.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n64.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n65.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n65.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n66.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n66.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n67.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n67.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n68.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n68.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n69.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n69.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n70.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n70.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n71.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n71.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n72.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n72.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n73.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n73.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v04s14n74.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n74.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n03.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n03.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n04.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n04.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n07.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n07.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n09.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n09.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n10.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n10.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n11.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n11.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n13.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n13.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n14.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n14.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n15.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n15.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n29.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n29.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n31.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n31.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n32.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n32.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n33.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n33.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n34.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n34.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n37.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n37.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n55.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n55.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n60.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n60.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n75.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n75.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n76.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n76.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n78.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n78.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n80.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n80.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n83.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n83.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n85.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n85.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n87.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n87.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/bm6a81v08s14n88.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v08s14n88.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/gaussianfiltcoeff.bin:$(TARGET_COPY_OUT_ODM)/lib64/gaussianfiltcoeff.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/outconvfiltcoeff.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeff.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/outconvfiltcoeffcq2x2.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffcq2x2.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/outconvfiltcoeffcq4x4.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffcq4x4.bin \
+    vendor/motorola/sm8845-common/proprietary/odm/lib64/outconvfiltcoeffqpd4x4.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffqpd4x4.bin \
     vendor/motorola/sm8845-common/proprietary/product/etc/permissions/UimGba.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/UimGba.xml \
     vendor/motorola/sm8845-common/proprietary/product/etc/permissions/UimGbaManager.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/UimGbaManager.xml \
     vendor/motorola/sm8845-common/proprietary/product/etc/permissions/UimService.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/UimService.xml \
@@ -15,7 +90,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/dpm/dpm.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/dpm/dpm.conf \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/init/dpmd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/dpmd.rc \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/init/qspa_system.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/qspa_system.rc \
-    vendor/motorola/sm8845-common/proprietary/system_ext/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/init/vendor.qti.qccsyshal_aidl-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.qti.qccsyshal_aidl-service.rc \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/init/wfdservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/wfdservice.rc \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/permissions/com.qti.dpmframework.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qti.dpmframework.xml \
@@ -70,8 +144,16 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/data/dsi_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/dsi_config.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/default-permissions/com.qualcomm.qti.cne.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default-permissions/com.qualcomm.qti.cne.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU10__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU10__.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU11__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU11__.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU1230.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1230.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU1240.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1240.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU12__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU12__.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU1310.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1310.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU13__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU13__.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/display/DPU9__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU9__.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/display/advanced_sf_offsets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/advanced_sf_offsets.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/display/pipe_config_DPU11__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/pipe_config_DPU11__.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/display/thermallevel_to_fps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/thermallevel_to_fps.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/dpm_vndr/vendor.dpm.conf:$(TARGET_COPY_OUT_VENDOR)/etc/dpm_vndr/vendor.dpm.conf \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/gpfspath_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gpfspath_oem_config.xml \
@@ -101,6 +183,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init.vendor.wlan.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.wlan.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/init_thermal-engine-v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine-v2.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/loc-launcher.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loc-launcher.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/lowi-server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lowi-server.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/motorola.hardware.sensorext.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.sensorext.service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/port-bridge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/port-bridge.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/qconfig.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qconfig.rc \
@@ -115,6 +198,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.adsprpc-guestos-service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.cdsprpc-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.cdsprpc-service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.diag_userdebug.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.diag_userdebug.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.fastrpc.pd-default-config.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.fastrpc.pd-default-config.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.hardware.alarm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.alarm-service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.hardware.display.color-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.color-service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.qti.hardware.dsp-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.dsp-service.rc \
@@ -128,6 +212,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/init/xtra-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/xtra-daemon.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_canoe_sku3/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_sku3/video_system_specs.json \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_canoe_v1/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_v1/video_system_specs.json \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_canoe_sku3.xml \
@@ -137,6 +222,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_canoe_sku3.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_canoe_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_canoe_v1.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_vendor.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/models/acd/event.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/event.eai \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/models/acd/music.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/music.eai \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/models/acd/speech.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/speech.eai \
@@ -177,42 +263,93 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/telephony_packages.xml:$(TARGET_COPY_OUT_VENDOR)/etc/telephony_packages.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/vhw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vhw.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/wfdconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wfdconfig.xml \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b00 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b01 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b02 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b03 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b04 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b05 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b06 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b07 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b08 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b09 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b10 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b11 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b12 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b13 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b14 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b15 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b16 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b17 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b18 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b19 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b20 \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.elf \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mbn \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.mdt \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b00 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b01 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b02 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b03 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b04 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b05 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b06 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b07 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b08 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b09 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b10 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b11 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b12 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b13 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b14 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b15 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b16 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b17 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b18 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b19 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b20 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.elf \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/CAMERA_ICP_1.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.mdt \
     vendor/motorola/sm8845-common/proprietary/vendor/firmware/cps4059.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cps4059.bin \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu20_1v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v.mbn \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu20_1v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v_unsigned.mbn \
-    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu30_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu30_4v.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b00 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b01 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b02 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b03 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b04 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b05 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b06 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b07 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b08:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b08 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b09:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b09 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b10 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b11 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b12 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b13 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b14 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b15 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b16 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b17 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b18 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b19 \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.mdt \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80000_aqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_aqe.fw \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80000_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_gmu.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80000_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_sqe.fw \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80000_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_zap.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80200_aqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_aqe.fw \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80200_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_gmu.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80200_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_sqe.fw \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80200_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_zap.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80900_aqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_aqe.fw \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80900_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_gmu.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80900_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_sqe.fw \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/gen80900_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_zap.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/venus_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_unsigned.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/venus_v6.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_v6.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/venus_v6_rsa.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_v6_rsa.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/venus_v7.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/venus_v7.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu40_1v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_1v.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu40_1v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_1v_unsigned.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu40_2v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu40_2v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v_unsigned.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu40_2v_v1.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v_v1.mbn \
+    vendor/motorola/sm8845-common/proprietary/vendor/firmware/vpu40_2v_v1_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu40_2v_v1_unsigned.mbn \
     vendor/motorola/sm8845-common/proprietary/vendor/gpu/kbc/sequence_manifest.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/sequence_manifest.bin \
     vendor/motorola/sm8845-common/proprietary/vendor/gpu/kbc/unified_kbcs_64.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_kbcs_64.bin \
-    vendor/motorola/sm8845-common/proprietary/vendor/gpu/kbc/unified_ksqs.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_ksqs.bin
+    vendor/motorola/sm8845-common/proprietary/vendor/gpu/kbc/unified_ksqs.bin:$(TARGET_COPY_OUT_VENDOR)/gpu/kbc/unified_ksqs.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn1nrt430.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1nrt430.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn1nrt43270.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1nrt43270.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn1rt1690_vga.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1rt1690_vga.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn1rt169270_vga.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1rt169270_vga.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn1rt430_vga.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1rt430_vga.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn1rt43270_vga.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1rt43270_vga.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn2all.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn2all.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn3_video.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn3_video.bin \
+    vendor/motorola/sm8845-common/proprietary/vendor/lib64/qsn3all.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn3all.bin
 
 PRODUCT_PACKAGES += \
     aidl_hdcp_interface-V1-ndk \
     btaudio_offload_if \
+    cellularSecurityModule \
+    com.motorola.hardware.display.config-V1-ndk \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     com.qualcomm.qti.imscmservice@1.0 \
     com.qualcomm.qti.imscmservice@2.0 \
@@ -274,6 +411,7 @@ PRODUCT_PACKAGES += \
     libBSTHDRDETECT \
     libBSTMultiExpoGainHDR \
     libCB \
+    libCsecClient \
     libDxHdcp \
     libDxHdcp_ext \
     libEvrcSwCodec \
@@ -285,6 +423,7 @@ PRODUCT_PACKAGES += \
     libGPreqcancel \
     libGPreqcancel_svc \
     libOpenCL \
+    libOpenCL_adreno \
     libPeripheralStateUtils \
     libQSEEComAPI \
     libQcelp13SwCodec \
@@ -301,15 +440,22 @@ PRODUCT_PACKAGES += \
     libQnnHtpNetRunExtensions \
     libQnnHtpPrepare \
     libQnnHtpProfilingReader \
+    libQnnHtpV81CalculatorStub \
+    libQnnHtpV81Stub \
+    libQnnNetRunDirectV81Stub \
     libQnnSaver \
     libQnnSystem \
+    libQshQmiIDL \
+    libQshSession \
     libQtiRilLoadable \
     libQtiSocket \
     libTUITAVMInterface \
     libTrustedInputAIDL \
     libTrustedUIAIDL \
+    libWlanServiceJni \
     libadm \
     libadreno_app_profiles \
+    libadreno_compiler_cl \
     libadreno_utils \
     libadropbox \
     libadsp_default_listener \
@@ -325,6 +471,7 @@ PRODUCT_PACKAGES += \
     libaudio_log_utils \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl \
+    libaw-utils \
     libbacklight-calib \
     libbatching \
     libbluetooth_audio_session_aidl_qti \
@@ -354,6 +501,7 @@ PRODUCT_PACKAGES += \
     libdapparamstorage \
     libdataitems \
     libdev_bt \
+    libdev_speaker \
     libdiag \
     libdigital-dimming \
     libdisp-aba \
@@ -362,6 +510,7 @@ PRODUCT_PACKAGES += \
     libdpps \
     libdrmfs \
     libdrmtime \
+    libdrmutils \
     libdsd2pcm \
     libdsi_netctrl \
     libdsutils \
@@ -380,6 +529,7 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgps.utils \
     libgpt \
+    libgpu_tonemapper \
     libgpudataproducer \
     libgsl \
     libhdr_als_adapter \
@@ -388,7 +538,9 @@ PRODUCT_PACKAGES += \
     libhdr_tm \
     libhdrdynamic \
     libhdrdynamicootf \
+    libhistogram \
     libhta_hexagon_runtime_qnn \
+    libiccprofile \
     libidl \
     libintervmipc \
     libizat_client_api \
@@ -440,6 +592,11 @@ PRODUCT_PACKAGES += \
     libnicm \
     libnicm_dsi \
     libnicm_utils \
+    libnspextensioncopyservice \
+    libnspextensionfrcservice \
+    libnspextensiongenericqnnservice \
+    libnspextensionsuperresolutionservice \
+    libnspframework \
     liboischannel \
     libopencv_core \
     libopencv_imgproc \
@@ -514,6 +671,7 @@ PRODUCT_PACKAGES += \
     libqrtrclient \
     libqseed3 \
     libqsh \
+    libqsh_ble_pb \
     libqshcamera_sensinghubapi \
     libqsocket \
     libqspm-mem-utils-vendor \
@@ -536,10 +694,15 @@ PRODUCT_PACKAGES += \
     libscveObjectTracker \
     libscveObjectTracker_stub \
     libsdedrm \
+    libsdm-brightnessaware-parser \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
+    libsdmclient \
+    libsdmcore \
+    libsdmdal \
     libsdmextension \
+    libsdmutils \
     libsdsprpc \
     libseclog \
     libsensinghubapi-prop \
@@ -588,6 +751,7 @@ PRODUCT_PACKAGES += \
     libsystem_health_mon2 \
     libtestutils \
     libtextclassifier_hash_vendor \
+    libtfa_utils \
     libtflite_vendor \
     libthermalclient \
     libthreadutils \
@@ -685,6 +849,7 @@ PRODUCT_PACKAGES += \
     sensors.moto \
     sensors.qsh \
     libquasar \
+    libvolumelistener \
     vendor.display.color@1.0 \
     vendor.display.color@1.1 \
     vendor.display.color@1.2 \
@@ -842,6 +1007,7 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libSurfaceUtil_jni \
     libdiag_system \
     libdisplayconfig.system.qti \
     libdpmctmgr \
@@ -896,7 +1062,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.qccsyshal@1.0 \
     vendor.qti.hardware.qccsyshal@1.1 \
-    vendor.qti.hardware.qccsyshal@1.2-halimpl \
     vendor.qti.hardware.qccsyshal@1.2 \
     vendor.qti.hardware.qccvndhal@1.0 \
     vendor.qti.hardware.slmadapter@1.0 \
@@ -1028,6 +1193,7 @@ PRODUCT_PACKAGES += \
     qcrilNrd \
     vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.display.color-service \
+    vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.sensorscalibrate-service \
     vendor.qti.hardware.soter-service \
     vendor.qti.hardware.trustedui-aidl-service-qti \
@@ -1101,7 +1267,6 @@ PRODUCT_PACKAGES += \
     wifidisplayhalservice \
     xtra-daemon \
     dpmd \
-    qccsyshal@1.2-service \
     qccsyshal_aidl-service \
     wfdservice64
 
