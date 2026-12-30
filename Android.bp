@@ -3393,40 +3393,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libagm",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libagm.so",
-            ],
-            shared_libs: [
-                "libar-gsl",
-                "liblog",
-                "libcutils",
-                "liblx-osal",
-                "libaudioroute",
-                "libats",
-                "libarmemlog",
-                "libtinyalsa",
-                "libaudio_log_utils",
-                "libexpat",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libar-pal",
     owner: "motorola",
     strip: {
@@ -5090,6 +5056,32 @@ cc_prebuilt_library_shared {
                 "libc++",
                 "libc",
                 "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libenginepostproc.moto",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libenginepostproc.moto.so",
+            ],
+            shared_libs: [
+                "libc",
+                "liblog",
+                "libm",
+                "libcutils",
+                "libc++",
                 "libdl",
             ],
         },
@@ -6850,6 +6842,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libmdmcutback.so",
             ],
             shared_libs: [
+                "libshim_sensors",
                 "libqmi_cci",
                 "libqmi_common_so",
                 "libutils",
@@ -7825,6 +7818,44 @@ cc_prebuilt_library_shared {
                 "libmdmdetect",
                 "libc++",
                 "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libpostprocclient.moto",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libpostprocclient.moto.so",
+            ],
+            shared_libs: [
+                "libc",
+                "libz",
+                "liblog",
+                "libcutils",
+                "libhidlbase",
+                "libbinder_ndk",
+                "libnativewindow",
+                "libvndksupport",
+                "libgralloctypes",
+                "android.hardware.graphics.common-V7-ndk",
+                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.camera.device-V3-ndk",
+                "android.hardware.camera.metadata-V3-ndk",
+                "vendor.qti.hardware.camera.offlinecamera-V3-ndk",
+                "libc++",
                 "libm",
                 "libdl",
             ],

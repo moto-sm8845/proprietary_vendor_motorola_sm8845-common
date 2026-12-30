@@ -467,7 +467,6 @@ PRODUCT_PACKAGES += \
     libadropbox \
     libadsp_default_listener \
     libadsprpc \
-    libagm \
     libar-pal \
     libarmemlog \
     libaualgo_arp_component \
@@ -525,6 +524,7 @@ PRODUCT_PACKAGES += \
     libeai_fixed \
     libeai_float \
     libengineplugin \
+    libenginepostproc.moto \
     libesesbprovision \
     libext_tflite_c \
     libfastcvdsp_stub \
@@ -620,6 +620,7 @@ PRODUCT_PACKAGES += \
     libpdmapper \
     libpdnotifier \
     libperipheral_client \
+    libpostprocclient.moto \
     libqc2audio_base \
     libqc2audio_basecodec \
     libqc2audio_core \
