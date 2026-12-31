@@ -1,0 +1,17 @@
+libqmi_cci.so
+libqmi_common_so.so
+libqmiservices.so
+libqmimotext.so
+libarc.ion.so
+libarcsoft_qnnhtp.so
+libmpbase.so
+libarcsoft_portrait_distortion_correction.so
+
+
+libqti-perfd-client.so
+libadsprpc.so
+libcdsprpc.so
+libsdsprpc.so
+libfastcvopt.so
+libOpenCL.so
+libenginepostproc.moto.so
